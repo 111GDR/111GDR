@@ -1,19 +1,23 @@
-<img src="./assets/profile-banner.svg" alt="111GDR — Learning tools for the web" width="880" />
+<img src="./assets/profile-cover.svg" width="960" alt="111GDR. Cut-paper cover with illustrated workflows for HtLearn and DevPath." />
 
-I build full-stack web apps that help people learn, practice, and keep track of their progress.
+I built a classroom for self-paced learning and a daily practice tracker for developers.
 
-## Featured projects
+### HtLearn
 
-### [HtLearn](https://github.com/111GDR/htlearn) · [Live app](https://htlearn.vercel.app/)
+The final exam unlocks after a student passes every chapter exam.
 
-An e-learning platform where teachers create courses and students work through multimedia lessons, quizzes, and exams at their own pace. It also includes an AI lesson tutor and automatically generated flashcards.
+[Source code](https://github.com/111GDR/htlearn) · [Live app](https://htlearn.vercel.app/)
 
-`React` · `TypeScript` · `Express` · `MongoDB` · `Docker`
+### DevPath
 
-### [DevPath](https://github.com/111GDR/devpath)
+The roadmap serves up one coding task at a time. Finishing a task advances your progress through the roadmap.
 
-A developer training tracker that turns a roadmap into daily programming tasks, with a progress dashboard and a practice streak.
+[Source code](https://github.com/111GDR/devpath)
 
-`React` · `JavaScript` · `Express` · `MongoDB`
+<details>
+<summary>How they work</summary>
 
-[Browse my public repositories →](https://github.com/111GDR?tab=repositories)
+- **HtLearn** Lesson → Chapter quiz → Progress
+- **DevPath** Roadmap → Daily task → Streak
+
+</details>
