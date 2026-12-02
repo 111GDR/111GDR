@@ -1,23 +1,6 @@
 <img src="./assets/profile-cover.svg" width="960" alt="111GDR. Cut-paper cover with illustrated workflows for HtLearn and DevPath." />
 
-I built a classroom for self-paced learning and a daily practice tracker for developers.
+## Projects
 
-### HtLearn
-
-The final exam unlocks after a student passes every chapter exam.
-
-[Source code](https://github.com/111GDR/htlearn) · [Live app](https://htlearn.vercel.app/)
-
-### DevPath
-
-The roadmap serves up one coding task at a time. Finishing a task advances your progress through the roadmap.
-
-[Source code](https://github.com/111GDR/devpath)
-
-<details>
-<summary>How they work</summary>
-
-- **HtLearn** Lesson → Chapter quiz → Progress
-- **DevPath** Roadmap → Daily task → Streak
-
-</details>
+- **[HtLearn](https://github.com/111GDR/htlearn)** — A self-paced classroom. Pass the chapter exams to unlock the final. [Live demo](https://htlearn.vercel.app/)
+- **[DevPath](https://github.com/111GDR/devpath)** — A coding practice tracker with one task a day and a roadmap that shows your progress.
