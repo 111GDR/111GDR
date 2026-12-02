@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="384" viewBox="0 0 960 384" role="img" aria-labelledby="title desc">
+  <title id="title">111GDR — HtLearn and DevPath</title>
+  <desc id="desc">A cobalt zine cover with cut-paper lettering and two printed diagrams for HtLearn and DevPath.</desc>
+  <defs>
+    <pattern id="screen" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(19)">
+      <circle cx="2" cy="2" r="1.22" fill="#171716"/>
+    </pattern>
+    <pattern id="grain" width="27" height="19" patternUnits="userSpaceOnUse">
+      <path d="M1 5h2m7 8h1m9-11h2M5 17h1m11-10h2m6 7h1" stroke="#171716" stroke-width=".8" fill="none"/>
+    </pattern>
+    <path id="one" d="M0 30 34 0h38v106h25v30H9v-30h24V43L0 55Z"/>
+    <path id="gdr" fill-rule="evenodd" d="M127 41H91C88 29 79 24 65 24c-22 0-32 15-32 44s10 44 33 44c14 0 24-6 28-17H65V68h64v21c0 33-25 51-63 51C22 140 0 113 0 68S24-4 66-4c32 0 55 15 61 45ZM144 0h52c46 0 72 25 72 68s-26 68-72 68h-52Zm35 29v78h15c26 0 39-13 39-39s-13-39-39-39ZM285 0h61c32 0 51 16 51 43 0 20-12 35-29 40l36 53h-42l-31-48h-11v48h-35Zm35 28v33h23c13 0 20-6 20-17s-7-16-20-16Z"/>
+  </defs>
+
+  <rect width="960" height="384" fill="#f7f2e5"/>
+  <path fill="#2245e7" d="M0 0h574l-13 65 3 35-17 65 5 48-19 73 3 41-10 57H0Z"/>
+  <path fill="url(#screen)" opacity=".31" d="M0 0h574l-13 65 3 35-17 65 5 48-19 73 3 41-10 57H0Z"/>
+  <rect width="960" height="384" fill="url(#grain)" opacity=".38"/>
+  <path d="M29 24v19M20 33h19m903 312v20m-10-10h20" fill="none" stroke="#171716" stroke-width="2"/>
+
+  <!-- Cut-paper wordmark with a deliberately offset second ink. -->
+  <g transform="translate(52 43) rotate(-5 55 70)">
+    <path d="m-11 0 123-6-3 150-125 4Z" fill="#171716"/>
+    <use href="#one" transform="translate(8 6) scale(.89)" fill="#2245e7"/>
+    <use href="#one" transform="translate(5 3) scale(.89)" fill="#f7f2e5"/>
+  </g>
+  <g transform="translate(178 36) rotate(4 55 70)">
+    <path d="m-11-5 123 5 1 143-124 2Z" fill="#f7f2e5"/>
+    <use href="#one" transform="translate(9 8) scale(.89)" fill="#2245e7"/>
+    <use href="#one" transform="translate(5 4) scale(.89)" fill="#171716"/>
+  </g>
+  <g transform="translate(305 45) rotate(-3 55 70)">
+    <path d="m-12-2 128-6-3 153-126 2Z" fill="#171716"/>
+    <use href="#one" transform="translate(10 8) scale(.89)" fill="#2245e7"/>
+    <use href="#one" transform="translate(6 4) scale(.89)" fill="#f7f2e5"/>
+  </g>
+  <g transform="translate(43 202) rotate(-3 205 70)">
+    <path d="m-14-8 448-9-4 163-455 4Z" fill="#171716"/>
+    <use href="#gdr" transform="translate(11 11)" fill="#2245e7"/>
+    <use href="#gdr" transform="translate(6 6)" fill="#f7f2e5"/>
+  </g>
+  <path d="m494 66-2 35m-16-18 34 3m-30-15 24 22m0-24-29 28" fill="none" stroke="#f7f2e5" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- HtLearn: lesson, quiz, progress. -->
+  <g transform="translate(546 49) rotate(-7 180 73)">
+    <path d="M5 7h350v143H5z" fill="#171716"/>
+    <path d="M0 0h350v143H0z" fill="#f7f2e5" stroke="#171716" stroke-width="3"/>
+    <text x="18" y="40" fill="#171716" font-family="Arial, sans-serif" font-weight="900" font-size="35" letter-spacing="-1">HtLearn</text>
+    <path d="M18 52h314" stroke="#171716" stroke-width="2"/>
+    <g fill="none" stroke="#2245e7" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M20 72q17-7 31 4 15-11 33-4v42q-18-5-33 5-14-10-31-5Zm31 4v43m-23-35q8-2 15 2m-15 8q8-2 15 2m17-10q8-4 16-2m-16 12q8-4 16-2"/>
+      <path d="M102 94h30m-7-6 7 6-7 6m88-6h30m-7-6 7 6-7 6"/>
+      <path d="M151 68h43v52h-43Zm9 16 4 4 7-8m-11 20 4 4 7-8m7-12h8m-8 16h8"/>
+      <path d="M263 117h62m-56-3v-16h11v16m8 0V89h11v25m8 0V75h11v39"/>
+    </g>
+  </g>
+
+  <!-- DevPath: roadmap, daily task, streak. -->
+  <g transform="translate(566 190) rotate(7 180 75)">
+    <path d="M7 8h342v144H7z" fill="#171716"/>
+    <path d="M0 0h342v144H0z" fill="#f7f2e5" stroke="#171716" stroke-width="3"/>
+    <path d="M0 0h342v52H0Z" fill="#2245e7" stroke="#171716" stroke-width="3"/>
+    <text x="17" y="38" fill="#f7f2e5" font-family="Arial, sans-serif" font-weight="900" font-size="35" letter-spacing="-1">DevPath</text>
+    <g fill="none" stroke="#171716" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M26 113h25V85h27m-27 12h24"/>
+      <circle cx="25" cy="113" r="5" fill="#f7f2e5"/><circle cx="80" cy="85" r="5" fill="#f7f2e5"/><circle cx="78" cy="97" r="4" fill="#f7f2e5"/>
+      <path d="M101 99h29m-7-6 7 6-7 6m85-6h30m-7-6 7 6-7 6"/>
+      <path d="M151 79h45v39h-45Zm0 10h45m-34-15v10m22-10v10m-20 17 6 6 13-13"/>
+      <path d="M260 87h15v14h-15Zm20 0h15v14h-15Zm20 0h15v14h-15Zm-40 19h15v14h-15Zm20 0h15v14h-15Zm20 0h15v14h-15Z"/>
+      <path fill="#2245e7" stroke="none" d="M259 86h17v16h-17zm20 0h17v16h-17zm20 0h17v16h-17z"/>
+    </g>
+    <path d="M246 94c2-24 67-29 79-10 10 16-12 28-34 31-24 4-46-2-44-16 3-12 27-20 40-22" fill="none" stroke="#ff5726" stroke-width="6" stroke-linecap="round"/>
+  </g>
+</svg>
